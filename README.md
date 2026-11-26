@@ -2,150 +2,76 @@
   <img src="./assets/security-banner.svg" alt="Harish Dhake — aspiring SOC Analyst focused on network security, threat detection, and SOC workflows" width="100%" />
 </p>
 
-<h1 align="center">Building practical tools for stronger security operations</h1>
+<h1 align="center">Harish Dhake | Aspiring SOC Analyst</h1>
 
 <p align="center">SOC Operations · Network Security · Threat Detection · Security Automation</p>
 
 <p align="center">
-  <a href="https://github.com/harishdhake-hd"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <a href="https://github.com/harishdhake-hd?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-C62828?style=for-the-badge&logo=github" alt="Explore projects" /></a>
-  <a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0E7490?style=for-the-badge&logo=vercel" alt="Portfolio website" /></a>
+  <a href="https://github.com/harishdhake-hd?tab=repositories">GitHub Projects</a> ·
+  <a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/">Portfolio</a>
 </p>
-
-<p align="center">
-  <a href="#about-me">About</a> · <a href="#featured-projects">Featured projects</a> · <a href="#project-directory">Project directory</a> · <a href="#security-toolkit">Toolkit</a> · <a href="#training-and-learning">Learning</a> · <a href="#collaboration-and-contact">Contact</a>
-</p>
-
----
 
 ## About me
 
-I'm **Harish Dhake**, a third-year Bachelor of Computer Applications (BCA) student at Modern College of Arts, Science and Commerce, Ganeshkhind, Pune. I'm working toward an entry-level **SOC Analyst / Security Analyst (L1)** role and building practical experience through projects and hands-on learning.
+I'm Harish Dhake, a third-year Bachelor of Computer Applications (BCA) student at Modern College of Arts, Science and Commerce, Ganeshkhind, Pune. I am preparing for entry-level SOC Analyst / Security Analyst (L1) roles and building practical skills through cybersecurity projects and hands-on learning.
 
-My project work explores network monitoring, packet capture, detection rules, log analysis, and small security utilities. I enjoy understanding how network activity is collected, how suspicious patterns can be identified, and how evidence can help an analyst investigate an event.
-
-<p align="center"><strong>Learn by building · Investigate with evidence · Improve through practice</strong></p>
-
-<p align="center"><img src="./assets/security-focus.svg" alt="Security focus: enrich indicators, investigate signals, and guide analyst action" width="100%" /></p>
-
-## AI-assisted SOC terminal — profile preview
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/soc-terminal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/soc-terminal-light.svg" />
-    <img src="./assets/soc-terminal-dark.svg" alt="Harish Dhake's terminal-style profile focused on network security, detection, and SOC learning" width="100%" />
-  </picture>
-</p>
+My interests include network monitoring, packet and log analysis, alert triage, threat detection, incident response, and Python automation. I aim to document my work clearly, use safe lab data, and distinguish learning projects from production-ready tools.
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><img src="./assets/project-netsentry.svg" alt="NetSentry — network monitoring and detection project" width="100%" /></p>
-      <p>A Python-based learning project focused on network telemetry, packet capture, and configurable threshold-based detection rules.</p>
-      <p><strong>Python · Scapy · Network monitoring</strong></p>
-      <p><a href="https://github.com/harishdhake-hd/NetSentry">Explore NetSentry →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><img src="./assets/project-soc-log-analyzer.svg" alt="SOC Log Analyzer — log review and suspicious pattern exploration" width="100%" /></p>
-      <p>A utility for practising log parsing, searching for suspicious patterns, and summarising security-relevant activity.</p>
-      <p><strong>Python · Log analysis · Detection basics</strong></p>
-      <p><a href="https://github.com/harishdhake-hd/soc-log-analyzer">Explore SOC Log Analyzer →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><img src="./assets/project-port-scanner.svg" alt="Network Port Scanner — Python socket and TCP scanning practice" width="100%" /></p>
-      <p>A beginner-friendly project for practising Python socket programming and authorised TCP port scanning in lab environments.</p>
-      <p><strong>Python · Sockets · TCP/IP</strong></p>
-      <p><a href="https://github.com/harishdhake-hd/Port--Scanner-">Explore Port Scanner →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><img src="./assets/project-learning.svg" alt="Cybersecurity learning — study resources and hands-on practice" width="100%" /></p>
-      <p>Learning repositories that organise cybersecurity topics and support consistent self-directed practice.</p>
-      <p><strong>Study notes · Learning resources</strong></p>
-      <p><a href="https://github.com/harishdhake-hd/Cybersecurity-Roadmap-2025">Cybersecurity Roadmap</a> · <a href="https://github.com/harishdhake-hd/90DaysOfCyberSecurity">90 Days of CyberSecurity</a></p>
-    </td>
-  </tr>
-</table>
+### [SOC Log Analyzer](https://github.com/harishdhake-hd/soc-log-analyzer)
+A Python learning project for parsing logs, identifying suspicious or noteworthy events, and producing summary statistics. It demonstrates foundational log analysis and security-event reporting.
 
-## Project directory
+**Focus:** Python · Log analysis · Detection fundamentals
 
-<details>
-<summary><strong>Browse projects and learning repositories</strong></summary>
+### [NetSentry](https://github.com/harishdhake-hd/NetSentry)
+A terminal-based network monitoring and detection learning project. It explores packet capture, configurable detection thresholds, and alert logging in an authorised lab environment.
 
-| Project | Focus | Technologies / format |
-| :--- | :--- | :--- |
-| [NetSentry](https://github.com/harishdhake-hd/NetSentry) | Network monitoring, telemetry, and detection-rule learning | Python, Scapy |
-| [SOC Log Analyzer](https://github.com/harishdhake-hd/soc-log-analyzer) | Log parsing and suspicious-pattern exploration | Python |
-| [Network Port Scanner](https://github.com/harishdhake-hd/Port--Scanner-) | Educational TCP scanning and socket programming | Python, sockets |
-| [Cybersecurity Roadmap 2025](https://github.com/harishdhake-hd/Cybersecurity-Roadmap-2025) | Cybersecurity study plan and learning resources | Markdown |
-| [90 Days of CyberSecurity](https://github.com/harishdhake-hd/90DaysOfCyberSecurity) | Structured cybersecurity learning | Markdown / study resources |
-| [Portfolio source code](https://github.com/harishdhake-hd/portfolio) | Source for personal portfolio | React / JavaScript |
-| [Resume repository](https://github.com/harishdhake-hd/Resume) | Resume-related files | Repository contents |
+**Focus:** Python · Scapy · Network monitoring · Alerting
 
-</details>
+### [SOC Log Analyzer and network-security projects](https://github.com/harishdhake-hd?tab=repositories)
+Browse my repositories for additional practice projects, including a firewall simulator, password analyzer, port-scanning exercise, and cybersecurity learning resources. Use scanning and traffic-monitoring tools only on systems and networks where you have permission.
 
-## Live portfolio
+## Recommended ServiceNow / SecOps project to study
 
-<p align="center"><a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/"><img src="./assets/portfolio-cta.svg" alt="Visit Harish Dhake's portfolio to explore projects and learning" width="100%" /></a></p>
+[ServiceNow Security Incident Automation Lab](https://github.com/RFLOVE-Glitch/servicenow-security-incident-automation-lab) is an **external project, not my work**. It is the closest match I found to my SOC career direction: its description covers synthetic incident triage, priority scoring, SLA escalation, analyst-approved response playbooks, audit evidence, and ServiceNow-inspired SecOps workflows.
 
-<p align="center"><a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/">Open my portfolio ↗</a></p>
+I’m using it as a reference for a future original portfolio project. A strong next step would be to build and document my own safe lab workflow that takes synthetic alerts through enrichment, severity/priority rationale, analyst review, escalation, and an auditable case summary—without claiming production integration or automated response capabilities that have not been implemented.
 
-## Security learning focus
+## Other projects and learning resources
+
+- [Firewall Simulator](https://github.com/harishdhake-hd/firewall-simulator) — security-learning project.
+- [Password Analyzer](https://github.com/harishdhake-hd/password-analyzer) — password-analysis practice.
+- [Network Port Scanner](https://github.com/harishdhake-hd/Port--Scanner-) — educational socket-programming and authorised lab practice.
+- [Cybersecurity Roadmap](https://github.com/harishdhake-hd/Cybersecurity-Roadmap-2025) — study plan and learning resources.
+- [90 Days of CyberSecurity](https://github.com/harishdhake-hd/90DaysOfCyberSecurity) — structured self-study resources.
+- [Portfolio source](https://github.com/harishdhake-hd/portfolio) — my React portfolio website.
+
+## Skills and learning focus
 
 | Area | Current focus |
 | :--- | :--- |
-| **Network security** | TCP/IP, packet inspection, traffic analysis, and authorised scanning labs |
-| **Monitoring & detection** | Network telemetry, threshold-based rules, suspicious-pattern identification, and alert logging |
-| **SOC investigation** | Log review, event summaries, alert triage concepts, and investigation fundamentals |
-| **Security development** | Python scripting, sockets, and analyst-focused utilities |
-| **SIEM concepts** | Learning SIEM fundamentals, event workflows, and detection concepts |
-| **Systems** | Developing Linux and Windows fundamentals for security labs |
+| SOC fundamentals | Alert review, event summaries, triage concepts, and incident-response workflows |
+| Network security | TCP/IP fundamentals, traffic analysis, packet inspection, and authorised lab exercises |
+| Detection | Threshold-based rules, suspicious-pattern identification, and alert logging |
+| Scripting | Python utilities and file processing; JavaScript/React through portfolio work |
+| Tools and platforms | Wireshark, Nmap, Scapy, Linux, Windows, and GitHub |
+| SIEM | Building foundational understanding of SIEM and event workflows |
 
-## Security toolkit
+## Education and development
 
-| Area | Tools and technologies |
-| :--- | :--- |
-| **Programming** | Python, JavaScript |
-| **Network analysis** | Wireshark, Nmap, TCP/IP fundamentals |
-| **Packet capture** | Scapy and packet-capture concepts used in network experiments |
-| **Backend & APIs** | FastAPI, REST APIs, WebSockets (where implemented in the relevant project) |
-| **Frontend** | React |
-| **SOC & detection** | Detection rules, log parsing, alert logging, security-event summaries |
+- **Bachelor of Computer Applications (BCA)** — Modern College of Arts, Science and Commerce, Ganeshkhind, Pune; third year.
+- **Current learning priorities:** Linux and Windows fundamentals, network and log investigation, SIEM concepts, threat detection, Python automation, and incident response.
+- My repositories include self-study materials and project exercises. I list certifications only when earned and verifiable; preparation or participation is not represented as certification.
 
-## Training and learning
+## Contact and collaboration
 
-<details>
-<summary><strong>Current learning and study resources</strong></summary>
-
-- **Cybersecurity learning:** edX courses and training resources.
-- **Programming foundations:** Harvard CS50 study.
-- **Self-directed study:** [Cybersecurity Roadmap 2025](https://github.com/harishdhake-hd/Cybersecurity-Roadmap-2025) and [90 Days of CyberSecurity](https://github.com/harishdhake-hd/90DaysOfCyberSecurity).
-- **Learning priorities:** network traffic investigation, Linux fundamentals, SIEM basics, threat detection, Python automation, and incident-response workflows.
-
-These are learning activities and study priorities, not a claim that every course has been completed. Certifications are not listed unless completion can be confirmed.
-
-</details>
-
-## Education and career direction
-
-| Education | Institution | Status |
-| :--- | :--- | :--- |
-| Bachelor of Computer Applications (BCA) | Modern College of Arts, Science and Commerce, Ganeshkhind, Pune | Third year |
-
-I'm preparing for entry-level **SOC Analyst / Security Analyst (L1)** opportunities and working to improve my ability to review network activity and logs, recognise suspicious patterns, write Python security utilities, learn SIEM workflows, and document findings clearly.
-
-## Collaboration and contact
-
-I'm open to feedback, collaboration, and code reviews on projects related to SOC tooling, network monitoring, and detection experiments.
+I'm open to feedback, code reviews, and collaboration on beginner-friendly SOC tooling, network monitoring, and security-detection projects.
 
 - **GitHub:** [harishdhake-hd](https://github.com/harishdhake-hd)
-- **Repositories:** [Browse my projects](https://github.com/harishdhake-hd?tab=repositories)
-- **Portfolio:** [portfolio-sooty-eta-9iubrd29jq.vercel.app](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/)
+- **Projects:** [Browse my repositories](https://github.com/harishdhake-hd?tab=repositories)
+- **Portfolio:** [Open my portfolio](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/)
 
 ---
 
-<p align="center"><strong>Building practical security tools, one investigation at a time.</strong><br />Harish Dhake</p>
+<p align="center"><strong>Building practical security skills, one investigation at a time.</strong><br />Harish Dhake</p>
