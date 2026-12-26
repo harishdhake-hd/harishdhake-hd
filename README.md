@@ -6,6 +6,10 @@ Final-year Bachelor of Computer Applications student in Pune, India, preparing f
 
 [Portfolio](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/) · [Repositories](https://github.com/harishdhake-hd?tab=repositories)
 
+## Résumé
+
+[View my résumé (DOCX)](https://github.com/harishdhake-hd/Resume/blob/HEAD/Harish_Dhake_Resume.docx) · [Download résumé](https://github.com/harishdhake-hd/Resume/raw/HEAD/Harish_Dhake_Resume.docx)
+
 ## Selected projects
 
 | Project | Focus |
