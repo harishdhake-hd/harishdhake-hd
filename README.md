@@ -4,15 +4,21 @@
 
 <p align="center"><img alt="SOC operations, network security, threat detection" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3200&amp;pause=1200&amp;color=49C6DC&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=SOC+Operations;Network+Security;Threat+Detection;Evidence-Based+Investigation"/></p>
 
+<img src="./assets/section-01.svg" alt="IDENTITY" width="100%"/>
+
 **Cybersecurity | SOC Operations | Network Security | Threat Detection**
 
 Final-year Bachelor of Computer Applications student in Pune, India, preparing for entry-level SOC Analyst (L1) and cybersecurity internship opportunities. I focus on network traffic analysis, security-event investigation and practical security tooling.
 
 [Portfolio](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/) · [Repositories](https://github.com/harishdhake-hd?tab=repositories)
 
+<img src="./assets/section-02.svg" alt="PROJECT ARCHIVE" width="100%"/>
+
 ## Project archive / Technical case files
 
 <table><tr><td width="50%"><a href="https://github.com/harishdhake-hd/NetSentry"><img src="./assets/project-1.svg" alt="NetSentry: Network monitoring / Python + Scapy" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/soc-log-analyzer"><img src="./assets/project-2.svg" alt="SOC Log Analyzer: Security event analysis" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/firewall-simulator"><img src="./assets/project-3.svg" alt="Firewall Simulator: Network security concepts" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/password-analyzer"><img src="./assets/project-4.svg" alt="Password Analyzer: Password security" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/Port--Scanner-"><img src="./assets/project-5.svg" alt="Port Scanner: Authorized lab scanning" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/portfolio"><img src="./assets/project-6.svg" alt="Personal Portfolio: React web development" width="100%"/></a></td></tr></table>
+
+<img src="./assets/section-03.svg" alt="NETSENTRY" width="100%"/>
 
 ### Project spotlight: NetSentry
 
@@ -34,6 +40,8 @@ flowchart LR
  class A,B,C,D,E,F,G core;
 ```
 
+<img src="./assets/section-04.svg" alt="TECHNICAL CAPABILITIES" width="100%"/>
+
 ## Technical arsenal / Skills and practice
 
 <p align="center"><img alt="Python, Linux, Windows, React, JavaScript and Git" src="https://skillicons.dev/icons?i=py,linux,windows,react,js,git&amp;theme=dark"/></p>
@@ -51,14 +59,28 @@ flowchart LR
 | Tools | Wireshark, Scapy, Nmap |
 | Currently developing | SIEM workflows, security automation and AI security |
 
+<img src="./assets/section-05.svg" alt="INVESTIGATION DESK" width="100%"/>
+
 ## Investigation desk / Security learning
 
-Current areas of study include denial-of-service attacks, DNS abuse, man-in-the-middle attacks, phishing and suspicious command execution. My goal is to document investigations with observable evidence, detection rationale, limitations and response recommendations.
+| Study topic | Investigation focus |
+| --- | --- |
+| SYN flood | Connection attempts and abnormal traffic volume |
+| DNS amplification | Unusual DNS response volume |
+| Man-in-the-middle | Unexpected network behavior and interception indicators |
+| ClickFix | Suspicious command execution and user-driven infection risks |
+| HTTP/2 Rapid Reset | Request cancellation patterns and service impact |
+
+These are learning topics, not claims of professional incident handling. My goal is to document evidence, detection rationale, limitations and response recommendations.
+
+<img src="./assets/section-06.svg" alt="EDUCATION" width="100%"/>
 
 ## Education
 
 **Bachelor of Computer Applications (BCA)**  
 Modern College of Arts, Science and Commerce, Ganeshkhind, Pune
+
+<img src="./assets/section-07.svg" alt="RESOURCE LIBRARY" width="100%"/>
 
 ## Study resources
 
@@ -68,9 +90,13 @@ Modern College of Arts, Science and Commerce, Ganeshkhind, Pune
 
 These are learning resources, distinct from my original projects.
 
+<img src="./assets/section-08.svg" alt="CONNECT" width="100%"/>
+
 ## Professional interests
 
 Open to entry-level SOC Analyst roles, cybersecurity internships and technical collaboration. I value accurate documentation, evidence-based investigation and authorized security testing.
+
+<img src="./assets/section-09.svg" alt="ACTIVITY" width="100%"/>
 
 ## Development activity
 
