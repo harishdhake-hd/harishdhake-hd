@@ -1,6 +1,10 @@
+<p align="center"><img width="100%" alt="Cybersecurity portfolio opening" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071426,100:087e91&amp;height=100&amp;section=header"/></p>
+
 <p align="center"><img src="./assets/profile-hero-2026.svg" alt="Harish Dhake cybersecurity portfolio" width="100%"/></p>
 
 <p align="center"><a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-12334b?style=for-the-badge"/></a> <a href="https://github.com/harishdhake-hd?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/PROJECTS-087e91?style=for-the-badge"/></a></p>
+
+<p align="center"><img alt="SOC operations, network security, threat detection" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3200&amp;pause=1200&amp;color=49C6DC&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=SOC+Operations;Network+Security;Threat+Detection;Evidence-Based+Investigation"/></p>
 
 **Cybersecurity | SOC Operations | Network Security | Threat Detection**
 
@@ -16,7 +20,26 @@ Final-year Bachelor of Computer Applications student in Pune, India, preparing f
 
 A Python command-line network monitoring project that explores packet capture, threshold-based detection and alert logging using Scapy. The published implementation is an educational lab project, not a validated production IDS.
 
+### NetSentry — packet-to-alert workflow
+
+The following diagram represents the published command-line sensor, not the planned enterprise platform.
+
+```mermaid
+flowchart LR
+ A[Authorized network interface] --> B[Scapy packet capture]
+ B --> C[Packet inspection]
+ C --> D{Detection rules}
+ D -->|Threshold matched| E[Security alert]
+ D -->|No match| F[Continue monitoring]
+ E --> G[Terminal output / logging]
+ classDef core fill:#102337,stroke:#49c6dc,color:#ffffff;
+ class A,B,C,D,E,F,G core;
+```
+
 ## Technical competencies
+
+<p align="center"><img alt="Python, Linux, Windows, React, JavaScript and Git" src="https://skillicons.dev/icons?i=py,linux,windows,react,js,git&amp;theme=dark"/></p>
+
 
 <p><img alt="Python" src="https://img.shields.io/badge/Python-102337?style=for-the-badge&amp;logo=python"/> <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-102337?style=for-the-badge&amp;logo=wireshark"/> <img alt="Linux" src="https://img.shields.io/badge/Linux-102337?style=for-the-badge&amp;logo=linux"/> <img alt="React" src="https://img.shields.io/badge/React-102337?style=for-the-badge&amp;logo=react"/> <img alt="Git" src="https://img.shields.io/badge/Git-102337?style=for-the-badge&amp;logo=git"/></p>
 
@@ -54,3 +77,5 @@ Open to entry-level SOC Analyst roles, cybersecurity internships and technical c
 ## Development activity
 
 [View my public contribution history](https://github.com/harishdhake-hd#year-list-container) · [Browse all repositories](https://github.com/harishdhake-hd?tab=repositories)
+
+<p align="center"><img width="100%" alt="End of portfolio" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071426,100:087e91&amp;height=100&amp;section=footer"/></p>
