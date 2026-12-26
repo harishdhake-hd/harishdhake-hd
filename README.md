@@ -1,6 +1,4 @@
-<p align="center"><img width="100%" alt="Cybersecurity portfolio opening" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071426,100:087e91&amp;height=100&amp;section=header"/></p>
-
-<p align="center"><img src="./assets/profile-hero-2026.svg" alt="Harish Dhake cybersecurity portfolio" width="100%"/></p>
+<p align="center"><img src="./assets/cyber-files-cinematic.svg" alt="Harish Dhake cybersecurity portfolio" width="100%"/></p>
 
 <p align="center"><a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-12334b?style=for-the-badge"/></a> <a href="https://github.com/harishdhake-hd?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/PROJECTS-087e91?style=for-the-badge"/></a></p>
 
@@ -12,7 +10,7 @@ Final-year Bachelor of Computer Applications student in Pune, India, preparing f
 
 [Portfolio](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/) · [Repositories](https://github.com/harishdhake-hd?tab=repositories)
 
-## Selected projects
+## Project archive / Technical case files
 
 <table><tr><td width="50%"><a href="https://github.com/harishdhake-hd/NetSentry"><img src="./assets/project-1.svg" alt="NetSentry: Network monitoring / Python + Scapy" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/soc-log-analyzer"><img src="./assets/project-2.svg" alt="SOC Log Analyzer: Security event analysis" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/firewall-simulator"><img src="./assets/project-3.svg" alt="Firewall Simulator: Network security concepts" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/password-analyzer"><img src="./assets/project-4.svg" alt="Password Analyzer: Password security" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/Port--Scanner-"><img src="./assets/project-5.svg" alt="Port Scanner: Authorized lab scanning" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/portfolio"><img src="./assets/project-6.svg" alt="Personal Portfolio: React web development" width="100%"/></a></td></tr></table>
 
@@ -36,7 +34,7 @@ flowchart LR
  class A,B,C,D,E,F,G core;
 ```
 
-## Technical competencies
+## Technical arsenal / Skills and practice
 
 <p align="center"><img alt="Python, Linux, Windows, React, JavaScript and Git" src="https://skillicons.dev/icons?i=py,linux,windows,react,js,git&amp;theme=dark"/></p>
 
@@ -53,7 +51,7 @@ flowchart LR
 | Tools | Wireshark, Scapy, Nmap |
 | Currently developing | SIEM workflows, security automation and AI security |
 
-## Security learning
+## Investigation desk / Security learning
 
 Current areas of study include denial-of-service attacks, DNS abuse, man-in-the-middle attacks, phishing and suspicious command execution. My goal is to document investigations with observable evidence, detection rationale, limitations and response recommendations.
 
