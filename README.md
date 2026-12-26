@@ -1,4 +1,6 @@
-# Harish Dhake
+<p align="center"><img src="./assets/profile-hero-2026.svg" alt="Harish Dhake cybersecurity portfolio" width="100%"/></p>
+
+<p align="center"><a href="https://portfolio-sooty-eta-9iubrd29jq.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-12334b?style=for-the-badge"/></a> <a href="https://github.com/harishdhake-hd?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/PROJECTS-087e91?style=for-the-badge"/></a></p>
 
 **Cybersecurity | SOC Operations | Network Security | Threat Detection**
 
@@ -6,26 +8,17 @@ Final-year Bachelor of Computer Applications student in Pune, India, preparing f
 
 [Portfolio](https://portfolio-sooty-eta-9iubrd29jq.vercel.app/) · [Repositories](https://github.com/harishdhake-hd?tab=repositories)
 
-## Résumé
-
-[View my résumé (DOCX)](https://github.com/harishdhake-hd/Resume/blob/HEAD/Harish_Dhake_Resume.docx) · [Download résumé](https://github.com/harishdhake-hd/Resume/raw/HEAD/Harish_Dhake_Resume.docx)
-
 ## Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [NetSentry](https://github.com/harishdhake-hd/NetSentry) | Python and Scapy network intrusion detection |
-| [SOC Log Analyzer](https://github.com/harishdhake-hd/soc-log-analyzer) | Log analysis and suspicious-event identification |
-| [Firewall Simulator](https://github.com/harishdhake-hd/firewall-simulator) | Firewall and network security concepts |
-| [Password Analyzer](https://github.com/harishdhake-hd/password-analyzer) | Password security and Python |
-| [Port Scanner](https://github.com/harishdhake-hd/Port--Scanner-) | Educational network scanning |
-| [Personal Portfolio](https://github.com/harishdhake-hd/portfolio) | React-based portfolio |
+<table><tr><td width="50%"><a href="https://github.com/harishdhake-hd/NetSentry"><img src="./assets/project-1.svg" alt="NetSentry: Network monitoring / Python + Scapy" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/soc-log-analyzer"><img src="./assets/project-2.svg" alt="SOC Log Analyzer: Security event analysis" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/firewall-simulator"><img src="./assets/project-3.svg" alt="Firewall Simulator: Network security concepts" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/password-analyzer"><img src="./assets/project-4.svg" alt="Password Analyzer: Password security" width="100%"/></a></td></tr><tr><td width="50%"><a href="https://github.com/harishdhake-hd/Port--Scanner-"><img src="./assets/project-5.svg" alt="Port Scanner: Authorized lab scanning" width="100%"/></a></td><td width="50%"><a href="https://github.com/harishdhake-hd/portfolio"><img src="./assets/project-6.svg" alt="Personal Portfolio: React web development" width="100%"/></a></td></tr></table>
 
 ### Project spotlight: NetSentry
 
 A Python command-line network monitoring project that explores packet capture, threshold-based detection and alert logging using Scapy. The published implementation is an educational lab project, not a validated production IDS.
 
 ## Technical competencies
+
+<p><img alt="Python" src="https://img.shields.io/badge/Python-102337?style=for-the-badge&amp;logo=python"/> <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-102337?style=for-the-badge&amp;logo=wireshark"/> <img alt="Linux" src="https://img.shields.io/badge/Linux-102337?style=for-the-badge&amp;logo=linux"/> <img alt="React" src="https://img.shields.io/badge/React-102337?style=for-the-badge&amp;logo=react"/> <img alt="Git" src="https://img.shields.io/badge/Git-102337?style=for-the-badge&amp;logo=git"/></p>
 
 | Domain | Knowledge and practice |
 | --- | --- |
@@ -57,3 +50,7 @@ These are learning resources, distinct from my original projects.
 ## Professional interests
 
 Open to entry-level SOC Analyst roles, cybersecurity internships and technical collaboration. I value accurate documentation, evidence-based investigation and authorized security testing.
+
+## Development activity
+
+[View my public contribution history](https://github.com/harishdhake-hd#year-list-container) · [Browse all repositories](https://github.com/harishdhake-hd?tab=repositories)
